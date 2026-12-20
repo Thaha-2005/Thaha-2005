@@ -1,9 +1,6 @@
 <div align="center">
   <img src="./assets/profile-banner.svg" alt="Thaha Nabeel K A — Software, Systems and Automation" width="100%" />
   <br />
-  <img src="https://komarev.com/ghpvc/?username=Thaha-2005&label=PROFILE%20VIEWS&color=48e0c0&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Thaha-2005?label=FOLLOWERS&style=flat-square&color=ad91ff" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/Thaha-2005?label=TOTAL%20STARS&style=flat-square&color=48e0c0" alt="GitHub stars" />
   <br /><br />
   <a href="https://thaha-nabeel-k-a.hatchable.site"><img src="https://img.shields.io/badge/PORTFOLIO-OPEN-48e0c0?style=for-the-badge&logo=googlechrome&logoColor=08111b" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/k-a-thaha-nabeel"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -111,18 +108,32 @@ My engineering focus is **Python backend development, systems engineering, and n
 
 ---
 
-## GitHub analytics
+## Professional experience
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Thaha-2005&show_icons=true&hide_border=true&theme=transparent&title_color=48e0c0&icon_color=ad91ff&text_color=c9d1d9" alt="GitHub statistics" />
-  <img height="175" src="https://github-readme-streak-stats.demolab.com?user=Thaha-2005&hide_border=true&theme=transparent&ring=48e0c0&fire=ad91ff&currStreakLabel=48e0c0&sideLabels=c9d1d9&dates=8b949e" alt="GitHub contribution streak" />
-  <br />
-  <img width="58%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thaha-2005&layout=compact&hide_border=true&theme=transparent&title_color=48e0c0&text_color=c9d1d9" alt="Most used languages" />
-</div>
+**IT Support & Network Technician (Part-time) — Shahi Computers**  
+*June 2023 – Present · Ambur, Tamil Nadu*
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Thaha-2005&bg_color=0d1117&color=48e0c0&line=ad91ff&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
-</div>
+- Troubleshoot Windows desktops, laptops, hardware, software, and peripheral issues.
+- Configure and troubleshoot computer networks, LAN connectivity, and related systems.
+- Maintain and troubleshoot CCTV systems, including configuration and firmware updates.
+- Support day-to-day computer operations and help resolve technical issues for users.
+
+## Education
+
+**B.Sc. Computer Science**  
+Islamiah College (Autonomous), Vaniyambadi · 2023–2026
+
+## Engineering focus
+
+| Area | Practical focus |
+|---|---|
+| Backend engineering | Python, FastAPI, REST APIs, SQLAlchemy, authentication, and service-layer design |
+| Databases | PostgreSQL, SQLite, relational schema design, migrations, and transaction workflows |
+| Business applications | Windows desktop software, billing and ledger workflows, PDF generation, and offline-first systems |
+| Systems & networking | Windows support, network troubleshooting, device monitoring, and learning network automation |
+| Web development | React, TypeScript, interactive interfaces, and 3D web experiences |
+
+**Current learning direction:** Linux administration, Python-based network automation, and building dependable backend systems.
 
 ---
 
